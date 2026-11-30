@@ -86,8 +86,11 @@ What the app will do?
 - IntelliJ IDEA
 
 ## Demo
+<b>Main Menu</b>
 
 ![Screenshot](./Screenshot_1.png)
+
+<b>Order signature Tacos</b>
 ![Screenshot](./Screenshot_2.png)
 
 ## A piece of code I am proud of
