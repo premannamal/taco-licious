@@ -100,7 +100,7 @@ SuperBurrito extend Taco, their constructors pre-load all the default ingredient
 customers add extra toppings just like a custom taco.
 
 
-## Future Work
+## Future Work 
 
 • Online Ordering Ready: Because the app separates the "ordering brain" from the register screen, Taco-licious can later plug in a website or mobile app without rebuilding the system from scratch.
 • Daily Sales Summary: Can be made to track total orders and revenue at the end of the day so the owner knows what sold best.
