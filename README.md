@@ -54,7 +54,7 @@ What the app will do?
 
 • As a cashier, I want to build a custom taco step-by-step (shell, protein, toppings, extras), so that I don’t miss any required customer choices.
 • As a cashier, I want the system to automatically calculate base prices, extra topping fees, so that I don't make manual math mistakes during rush hours.
-• As a cashier, I want to add items or cancel from an active order before checkout, so that I can easily handle last-minute customer changes.
+• As a cashier, I want to add items or remove toppings or cancel from an active order before checkout, so that I can easily handle last-minute customer changes.
 • As a cashier, I want to generate a clear, itemized receipt after payment, so that customers have proof of purchase and can verify their custom toppings.
 • As a line cook, I want to receive clear, standardized digital order tickets instead of handwritten notes, so that I don't make mistakes from hard-to-read handwriting.
 • As a customer, I want to customize every ingredient on my taco and add sides or drinks, so that I get my meal made exactly the way I like it.
