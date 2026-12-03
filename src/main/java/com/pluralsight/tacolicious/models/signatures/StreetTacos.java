@@ -5,7 +5,6 @@ import com.pluralsight.tacolicious.models.toppings.MeatTopping;
 import com.pluralsight.tacolicious.models.toppings.RegularTopping;
 
 public class StreetTacos extends Taco {
-    //Constructor method for StreetTacos
     public StreetTacos() {
         super("3-Taco", "Corn");
         addTopping(new MeatTopping("Carne Asada", false));
