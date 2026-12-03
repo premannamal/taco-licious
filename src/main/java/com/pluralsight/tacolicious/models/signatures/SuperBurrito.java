@@ -6,7 +6,6 @@ import com.pluralsight.tacolicious.models.toppings.MeatTopping;
 import com.pluralsight.tacolicious.models.toppings.RegularTopping;
 
 public class SuperBurrito extends Taco {
-    //Constructor method for SuperBurrito
     public SuperBurrito() {
         super("Burrito", "Flour");
         addTopping(new MeatTopping("Carnitas", false));
