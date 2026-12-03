@@ -9,7 +9,6 @@ public class Order {
     private List<Orderable> items;
     private LocalDateTime timestamp;
 
-    //Default Constructor
     public Order() {
         this.items = new ArrayList<>();
         this.timestamp = LocalDateTime.now();
@@ -19,12 +18,10 @@ public class Order {
         items.add(item); // Maintains insertion order (most recent last)
     }
 
-    //gettor method for items
     public List<Orderable> getItems() {
         return items;
     }
 
-    //gettor methods for timestamp
     public LocalDateTime getTimestamp() {
         return timestamp;
     }
