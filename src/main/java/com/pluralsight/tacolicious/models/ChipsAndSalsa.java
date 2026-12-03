@@ -4,7 +4,6 @@ public class ChipsAndSalsa implements Orderable {
     private String salsaType;
     private static final double PRICE = 1.50;
 
-    //Constructor for ChipAndSalsa
     public ChipsAndSalsa(String salsaType)
     {
         this.salsaType = salsaType;
