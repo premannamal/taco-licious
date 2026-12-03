@@ -4,13 +4,11 @@ public class Drink implements Orderable {
     private String size; // Small, Medium, Large
     private String flavor;
 
-    //Constuctor for Drink
     public Drink(String size, String flavor) {
         this.size = size;
         this.flavor = flavor;
     }
 
-    //getPrice() method is overwritten
     @Override
     public double getPrice() {
         switch (size.toLowerCase()) {
