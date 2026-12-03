@@ -33,7 +33,7 @@ What the app will do?
 
 ## Hierarchy
 
-![tacalicious-drawio.png](../../Downloads/tacalicious-drawio.png)
+![tacalicious-drawio.png](./tacalicious-drawio.png)
 
 ## Features
 
