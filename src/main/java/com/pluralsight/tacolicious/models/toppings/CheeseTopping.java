@@ -2,7 +2,6 @@ package com.pluralsight.tacolicious.models.toppings;
 
 public class CheeseTopping extends Topping {
 
-    //Constructor
     public CheeseTopping(String name, boolean isExtra) {
         super(name, isExtra);
     }
