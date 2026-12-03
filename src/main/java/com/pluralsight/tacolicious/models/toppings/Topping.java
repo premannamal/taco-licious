@@ -10,12 +10,10 @@ public abstract class Topping {
         this.isExtra = isExtra;
     }
 
-    //gettor method for name
     public String getName() {
         return name;
     }
 
-    //gettor method for isExtra
     public boolean isExtra() {
         return isExtra;
     }
