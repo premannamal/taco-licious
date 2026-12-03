@@ -3,7 +3,9 @@
 TACO-licious POS application replaces manual paper tickets with a fast, accurate, and guided ordering experience for both staff and customers.
 
 • Full Customization: Lets customers easily build tacos exactly how they want them and add sides or drinks to the same order.
+
 • Transparent Pricing: Shows real-time price updates as ingredients are added or removed.
+
 • Order Tracking: Provides status updates (e.g., Received, Preparing, Ready for Pickup) when ordering online or waiting at the counter.
 
 
@@ -20,9 +22,13 @@ Right now, staff write down every custom taco order by hand. Because the shop is
 What the app will do?
 
 • Make Customizing Easy: Guides cashiers step-by-step as customers pick their taco shell, meat, salsa, and extras.
+
 • Handle the Math Automatically: Instantly adds up the total cost—including extra charges for items like guacamole—and calculates tax so there are no pricing mistakes.
+
 • Speed Up Checkout: Lets staff quickly take cash or card payments and print or display a clean, easy-to-read receipt.
+
 • Keep the Kitchen Organized: Sends clear, digital order tickets straight to the kitchen staff so every taco is made right the first time.
+
 • Get Ready for Online Ordering: Built in a clean, organized way (using Object-Oriented Design) so that later on, the shop can easily connect this exact same
 
 ## Features
@@ -31,34 +37,47 @@ What the app will do?
 1. Ordering & Customization
 
 • Step-by-Step Taco Builder: Walks staff through picking a taco shell, protein, toppings, and sauces so nothing gets forgotten.
+
 • Custom Modifications: Easily add extra portions, or put sauces on the side.
+
 • Combos, Sides & Drinks: Add chips, salsa, churros, or beverages to the same order alongside custom tacos.
 
 2. Automatic Pricing & Checkout
 
 • Instant Price Calculation: Automatically updates the total as ingredients are added, including upcharges for premium extras like guacamole or double meat.
+
 • Digital & Printed Receipts: Generates a clear, itemized receipt showing every taco and its chosen toppings.
 
 3. Kitchen & Order Management
 
 • Clear Kitchen Tickets: Sends neat, easy-to-read digital orders directly to the kitchen screen or printer—eliminating messy handwriting mistakes.
+
 • Order Status Tracking: Tracks every order from Placed → Preparing → Ready for Pickup.
+
 • Easy Order Cancels: Lets staff quickly cancel an item before the order is sent to the kitchen.
 
 4. Built for Future Growth
 
 • Online Ordering Ready: Because the app separates the "ordering brain" from the register screen, TACO-licious can later plug in a website or mobile app without rebuilding the system from scratch.
+
 • Daily Sales Summary: Tracks total orders and revenue at the end of the day so the owner knows what sold best.
 
 ## User Stories
 
 • As a cashier, I want to build a custom taco step-by-step (shell, protein, toppings, extras), so that I don’t miss any required customer choices.
+
 • As a cashier, I want the system to automatically calculate base prices, extra topping fees, so that I don't make manual math mistakes during rush hours.
+
 • As a cashier, I want to add items or remove toppings or cancel from an active order before checkout, so that I can easily handle last-minute customer changes.
+
 • As a cashier, I want to generate a clear, itemized receipt after payment, so that customers have proof of purchase and can verify their custom toppings.
+
 • As a line cook, I want to receive clear, standardized digital order tickets instead of handwritten notes, so that I don't make mistakes from hard-to-read handwriting.
+
 • As a customer, I want to customize every ingredient on my taco and add sides or drinks, so that I get my meal made exactly the way I like it.
+
 • As a customer, I want to see how much extra toppings cost as I build my order, so that there are no surprises at checkout.
+
 • As a shop owner, I want to easily add new toppings, shells, or menu items without rewriting the whole system, so that I can update the menu as the business grows.
 
 ## Setup

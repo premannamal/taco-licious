@@ -11,7 +11,6 @@ public class Taco implements Orderable {
     private boolean isCovered;
     private List<Topping> toppings;
 
-    //Constructor
     public Taco(String size, String shell) {
         this.size = size;
         this.shell = shell;
@@ -44,7 +43,6 @@ public class Taco implements Orderable {
         return isCovered;
     }
 
-    //gettor
     @Override
     public double getPrice() {
         double total;
@@ -66,9 +64,6 @@ public class Taco implements Orderable {
         }
         return total;
     }
-
-    //gettor
-
 
     @Override
     public String getDescription() {
