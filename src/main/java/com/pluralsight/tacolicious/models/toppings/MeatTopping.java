@@ -2,7 +2,6 @@ package com.pluralsight.tacolicious.models.toppings;
 
 public class MeatTopping extends Topping {
 
-    //constructor
     public MeatTopping(String name, boolean isExtra) {
         //call super classes constructor
         super(name, isExtra);
