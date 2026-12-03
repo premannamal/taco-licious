@@ -31,6 +31,10 @@ What the app will do?
 
 • Get Ready for Online Ordering: Built in a clean, organized way (using Object-Oriented Design) so that later on, the shop can easily connect this exact same
 
+## Hierarchy
+
+![tacalicious-drawio.png](../../Downloads/tacalicious-drawio.png)
+
 ## Features
 
 
@@ -105,7 +109,7 @@ What the app will do?
 - IntelliJ IDEA
 
 ## Demo
-<b>Main Menu</b>
+<b>Main Menu
 
 ![Screenshot](./Screenshot_1.png)
 
