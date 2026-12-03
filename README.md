@@ -37,7 +37,6 @@ What the app will do?
 
 ## Features
 
-
 1. Ordering & Customization
 
 • Step-by-Step Taco Builder: Walks staff through picking a taco shell, protein, toppings, and sauces so nothing gets forgotten.
