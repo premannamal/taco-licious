@@ -6,8 +6,6 @@ TACO-licious POS application replaces manual paper tickets with a fast, accurate
 
 • Transparent Pricing: Shows real-time price updates as ingredients are added or removed.
 
-• Order Tracking: Provides status updates (e.g., Received, Preparing, Ready for Pickup) when ordering online or waiting at the counter.
-
 
 ## Description of the Project
 
@@ -25,11 +23,11 @@ What the app will do?
 
 • Handle the Math Automatically: Instantly adds up the total cost—including extra charges for items like guacamole—and calculates tax so there are no pricing mistakes.
 
-• Speed Up Checkout: Lets staff quickly take cash or card payments and print or display a clean, easy-to-read receipt.
+• Speed Up Checkout: Lets staff quickly print or display a clean, easy-to-read receipt.
 
 • Keep the Kitchen Organized: Sends clear, digital order tickets straight to the kitchen staff so every taco is made right the first time.
 
-• Get Ready for Online Ordering: Built in a clean, organized way (using Object-Oriented Design) so that later on, the shop can easily connect this exact same
+• Get Ready for Online Ordering: Built in a clean, organized way using Object-Oriented Design.
 
 ## Hierarchy
 
@@ -41,7 +39,7 @@ What the app will do?
 
 • Step-by-Step Taco Builder: Walks staff through picking a taco shell, protein, toppings, and sauces so nothing gets forgotten.
 
-• Custom Modifications: Easily add extra portions, or put sauces on the side.
+• Custom Modifications: Easily add extra portions, remove toppings, or put sauces on the side.
 
 • Combos, Sides & Drinks: Add chips, salsa, churros, or beverages to the same order alongside custom tacos.
 
@@ -81,7 +79,7 @@ What the app will do?
 
 • As a customer, I want to see how much extra toppings cost as I build my order, so that there are no surprises at checkout.
 
-• As a shop owner, I want to easily add new toppings, shells, or menu items without rewriting the whole system, so that I can update the menu as the business grows.
+• As a shop owner, I want to easily add or remove toppings, shells, or menu items without rewriting the whole system, so that I can update the menu as the business grows.
 
 ## Setup
 
